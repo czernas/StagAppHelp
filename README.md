@@ -32,6 +32,9 @@ Text with **bold**, _italic_ and [a link](https://example.com).
 ```
 
 - `##` starts a section shown open, `###` one folded under its heading until tapped.
+- A heading ending in `{classic}` or `{plus}` marks a section about one look only: `{classic}` the look without
+  Univerzita Plus, `{plus}` the new look. The app opens the reader's look's sections and folds the other look's,
+  whatever the heading level; unmarked sections stay as written. Mark the same sections in both languages.
 - Paragraphs in a row are one block. A single plain paragraph is shown as text, anything else as formatted text.
 - HTML written in the Markdown is passed through as it is.
 
