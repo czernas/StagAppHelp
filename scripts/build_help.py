@@ -24,12 +24,17 @@ with front matter, then the topic's sections:
 
     ![Alt text](webview_login_tul.png)   an image from this repository
 
+    ### V klasickém vzhledu {classic}   a section about one look only: {classic} (without Univerzita Plus) or
+    ## Karta Dnes {plus}                {plus} (the new look). The app opens a section of the reader's look and folds
+                                        the other look's, whatever its heading level; unmarked sections keep theirs
+
 Text before the first heading is a section without a heading. Plain paragraphs become `text` items, anything with
 formatting, a list or a line break becomes an `html` item; paragraphs in a row are one item. The JSON is the format
 the app already reads (`HelpCategory.Categories`), so the app doesn't care where it came from.
 
 The build fails (and the workflow publishes nothing) on a malformed topic, an image that isn't in the repository,
-a topic missing in one of the languages, or categories whose order differs between the languages.
+a topic missing in one of the languages, categories whose order differs between the languages, an unknown {marker},
+or a topic whose sections' looks differ between the languages.
 """
 
 import json
@@ -42,6 +47,9 @@ TOPICS = ROOT / "topics"
 BUILD = ROOT / "build"
 LANGUAGES = ["cs", "en"]
 REQUIRED = ["category", "categoryOrder", "order", "title"]
+# A heading's {marker}: the look its section is about. The section's JSON gets it as "look"
+LOOKS = {"classic", "plus"}
+LOOK_MARKER = re.compile(r"^(.*?)\s*\{(\w+)\}$")
 
 
 class TopicError(Exception):
@@ -131,19 +139,26 @@ def parse_sections(body, path):
             sections.append({"items": items})
         return items
 
-    def new_section(kind, title):
+    def new_section(kind, title, number):
         nonlocal items
         end_block()
         items = []
-        sections.append({"items": items})
+        section = {"items": items}
+        marker = LOOK_MARKER.match(title)
+        if marker:
+            title, look = marker.groups()
+            if look not in LOOKS:
+                raise TopicError(f"{path}: line {number}: unknown {{{look}}}, use {{classic}} or {{plus}}")
+            section["look"] = look
+        sections.append(section)
         items.append({"kind": kind, "value": title})
 
     for number, raw in enumerate(body.splitlines(), start=1):
         line = raw.rstrip()
         if line.startswith("### "):
-            new_section("expandable", line[4:].strip())
+            new_section("expandable", line[4:].strip(), number)
         elif line.startswith("## "):
-            new_section("expanded", line[3:].strip())
+            new_section("expanded", line[3:].strip(), number)
         elif line.startswith("#"):
             raise TopicError(f"{path}: line {number}: only ## (open) and ### (folded) headings are used")
         elif IMAGE.match(line):
@@ -173,6 +188,7 @@ def load_topic(path):
     icon = meta.get("icon")
     if icon and "/" in icon and not (ROOT / icon).is_file():
         raise TopicError(f"{path}: icon {icon!r} isn't in the repository")
+    meta["looks"] = [section.get("look") for section in sections]
     topic = {"title": meta["title"], "sections": sections}
     if icon:
         topic["imageName"] = icon
@@ -223,6 +239,9 @@ def main():
             places = {(metas[language][name]["categoryOrder"], metas[language][name]["order"]) for language in LANGUAGES}
             if len(places) > 1:
                 errors.append(f"{name}: categoryOrder/order differ between the languages")
+            looks = {tuple(metas[language][name]["looks"]) for language in LANGUAGES}
+            if len(looks) > 1:
+                errors.append(f"{name}: the sections' {{classic}}/{{plus}} differ between the languages")
     if errors:
         print("Help is not valid:", *errors, sep="\n  ", file=sys.stderr)
         sys.exit(1)
