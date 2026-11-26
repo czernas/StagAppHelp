@@ -25,6 +25,6 @@ Tap **Add teacher's timetable** and search for the teacher.
 
 **Sharing with** lists the people you share your timetable with. For each one, you can choose **Revoke access to my timetable**.
 
-### In the classic look
+### In the classic look {classic}
 
 Friends are in **Menu** › **Friends**, and **Share my timetable** and **Add friend via QR code** work the same way. Add a teacher with the **+** button, or with the star next to their name in search or on a subject. Under **Sharing with**, you can also pause sharing your timetable.

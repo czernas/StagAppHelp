@@ -28,6 +28,6 @@ Ověřte, že máte zvolené správné **Období** a že rozvrh neskrývá **Fil
 
 Zkuste aplikaci odinstalovat a znovu nainstalovat. Pokud ani to nepomůže, napište nám přes **Zpětnou vazbu** a uveďte přihlašovací jméno, univerzitu a e-mail, na který Vám můžeme odpovědět.
 
-### V klasickém vzhledu
+### V klasickém vzhledu {classic}
 
 **Nastavení** a **Zpětnou vazbu** najdete v **Menu**.

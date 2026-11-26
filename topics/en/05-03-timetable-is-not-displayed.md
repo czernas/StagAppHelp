@@ -28,6 +28,6 @@ Make sure you've chosen the right **Dates** and that the timetable isn't hidden 
 
 Try deleting and reinstalling the app. If that doesn't help either, write to us through **Feedback** and include your username, university and an e-mail address we can reply to.
 
-### In the classic look
+### In the classic look {classic}
 
 You'll find **Settings** and **Feedback** in the **Menu**.

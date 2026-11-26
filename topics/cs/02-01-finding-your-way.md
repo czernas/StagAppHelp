@@ -12,7 +12,7 @@ Aplikace obsahuje to nejdůležitější, co během studia potřebujete: rozvrh,
 
 Další informace naleznete na webu [univerzita.app](https://www.univerzita.app).
 
-## Nový vzhled (Univerzita Plus)
+## Nový vzhled (Univerzita Plus) {plus}
 
 Aplikace má čtyři karty ve spodní liště:
 
@@ -25,7 +25,7 @@ Vaše iniciály vpravo nahoře otevírají **Účet**: přihlášení a studia, 
 
 ![Karta Dnes](screenshots/today_cs.png)
 
-### V klasickém vzhledu
+### V klasickém vzhledu {classic}
 
 Spodní lišta má karty **Studium**, **Rozvrh**, **Prozkoumat**, **Oblíbené** a **Menu**. Profil se známkami a termíny otevřete na kartě **Studium** tlačítkem **Zobrazit profil**, nebo nahoře v **Menu**. V **Menu** najdete také místnosti, vyhledávání, harmonogram, přátele, nabídky, menzu, nápovědu a nastavení. Na iPadu je místo spodní lišty postranní panel.
 

@@ -6,7 +6,7 @@ title: Vyhledávání
 icon: magnifyingglass
 ---
 
-## Co lze vyhledat
+## Co lze vyhledat {plus}
 
 Pole **Hledat lidi, předměty a termíny** je nahoře na kartě **Kampus**. Vyberte, co hledáte: **Lidé**, **Předměty**, nebo **Termíny**. Tlačítkem trychtýře zvolíte, podle čeho hledat.
 
@@ -18,6 +18,6 @@ Pokud mají výsledky přibývat už při psaní, zapněte v **Nastavení** › 
 
 Vyhledávání potřebuje připojení k internetu.
 
-### V klasickém vzhledu
+### V klasickém vzhledu {classic}
 
 Vyhledávání najdete v **Menu** › **Vyhledávání**. Nahoře zvolíte **Student**, **Zaměstnanec**, **Předmět**, nebo **Zkouška**. Předmět podle názvu hledejte v jazyce, který má aplikace nastavený.

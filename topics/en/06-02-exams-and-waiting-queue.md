@@ -6,7 +6,7 @@ title: Exams and the waiting queue
 icon: checkmark.seal
 ---
 
-## Exam and pre-exam dates
+## Exam and pre-exam dates {plus}
 
 On the **Study** tab, **Exams** lists your subjects with exams and pre-exams. Tap a subject to expand its dates. When a subject has both, use **Show** to choose **All**, **Exams** or **Pre-exams**. Dates that are over are folded under **Past**.
 
@@ -24,6 +24,6 @@ When a date is full and STAG allows a queue, you'll see **Join queue**. As soon 
 
 The app notifies you of a new exam date if you have that turned on (see **Notifications**).
 
-### In the classic look
+### In the classic look {classic}
 
 Exam dates are in your profile on the **Exams** tab (or **Menu** › **Exams**). Each subject has its own card. When a subject has both exams and pre-exams, switch between them with **Exams** / **Pre-exams**. **Sign in**, **Sign out**, **Join queue** and **Leave queue** work the same way.

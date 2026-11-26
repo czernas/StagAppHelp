@@ -22,6 +22,6 @@ In **Account** › **Support development**, you can support the app's developmen
 
 **About app** has our contact details, the app version, the licences of the libraries used, and the terms and conditions.
 
-### In the classic look
+### In the classic look {classic}
 
 **Feedback**, **Tip jar**, **Help** and **About app** are in the **Menu**. Change the **App icon** in **Menu** › **Settings** › **Application**.

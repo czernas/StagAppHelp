@@ -25,7 +25,7 @@ Většinu obrazovek (Dnes, Studium, Kampus, Přátelé, Místnosti, Menza…) ob
 
 Nastavení najdete v **Účtu** › **Nastavení**.
 
-### V klasickém vzhledu
+### V klasickém vzhledu {classic}
 
 Nastavení najdete v **Menu** › **Nastavení**.
 

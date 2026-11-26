@@ -25,7 +25,7 @@ You can also pull down to refresh most screens (Today, Study, Campus, Friends, R
 
 You'll find the settings in **Account** › **Settings**.
 
-### In the classic look
+### In the classic look {classic}
 
 You'll find the settings in **Menu** › **Settings**.
 

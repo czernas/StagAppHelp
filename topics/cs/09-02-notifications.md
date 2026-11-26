@@ -24,6 +24,6 @@ Hlavním přepínačem **Upozornění** vypnete všechna najednou.
 - Zapněte **Aktualizace na pozadí** v **Nastavení** › **Interval synchronizace**. Nové známky a termíny aplikace hlídá na pozadí.
 - Předměty, které máte skryté v upozorněních, upozornění nepošlou (viz **Filtr a skryté předměty**).
 
-### V klasickém vzhledu
+### V klasickém vzhledu {classic}
 
 Upozornění nastavíte v **Menu** › **Nastavení** › **Upozornění**.

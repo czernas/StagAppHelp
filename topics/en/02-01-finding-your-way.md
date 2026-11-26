@@ -12,7 +12,7 @@ The app has what you need most during your studies: your timetable, grades, exam
 
 You'll find more at [univerzita.app](https://www.univerzita.app).
 
-## The new look (University Plus)
+## The new look (University Plus) {plus}
 
 The app has four tabs at the bottom:
 
@@ -25,7 +25,7 @@ Your initials at the top right open **Account**: sign-in and studies, notices fr
 
 ![The Today tab](screenshots/today_en.png)
 
-### In the classic look
+### In the classic look {classic}
 
 The tab bar has **Study**, **Timetable**, **Explore**, **Favorites** and **Menu**. Open your profile with grades and exam dates from the **Study** tab with **Show profile**, or at the top of the **Menu**. The **Menu** also holds rooms, search, the schedule, friends, offers, the canteen, Help and settings. On iPad, a sidebar replaces the tab bar.
 

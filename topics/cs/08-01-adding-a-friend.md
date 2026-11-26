@@ -25,6 +25,6 @@ Klepněte na **Přidat rozvrh vyučujícího** a vyučujícího vyhledejte.
 
 V části **Sdílím s** vidíte, komu svůj rozvrh sdílíte. U každého můžete zvolit **Odebrat přístup k mému rozvrhu**.
 
-### V klasickém vzhledu
+### V klasickém vzhledu {classic}
 
 Přátele najdete v **Menu** › **Přátelé**, tlačítka **Sdílet můj rozvrh** a **Přidat kamaráda pomocí QR kódu** fungují stejně. Vyučujícího přidáte tlačítkem **+**, nebo hvězdičkou u jeho jména ve vyhledávání či u předmětu. V části **Sdílím s** můžete sdílení rozvrhu také pozastavit.

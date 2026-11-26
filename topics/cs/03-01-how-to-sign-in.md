@@ -6,11 +6,11 @@ title: Jak se přihlásit?
 icon: person.crop.circle.badge.checkmark
 ---
 
-## Kde se přihlásit
+## Kde se přihlásit {plus}
 
 Na kartě **Dnes** zvolte svou univerzitu a klepněte na **Přihlásit se**. Přihlásit se můžete také v **Účtu** pod iniciálami vpravo nahoře.
 
-### V klasickém vzhledu
+### V klasickém vzhledu {classic}
 
 Univerzitu zvolíte a přihlásíte se na kartě **Studium**, nebo nahoře v **Menu**.
 

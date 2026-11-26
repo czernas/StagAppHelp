@@ -24,6 +24,6 @@ The main **Notifications** switch turns them all off at once.
 - Turn on **Background updates** in **Settings** › **Synchronization Interval**. The app watches for new grades and exam dates in the background.
 - Subjects hidden in notifications don't send any (see **Filter and hidden subjects**).
 
-### In the classic look
+### In the classic look {classic}
 
 Set up notifications in **Menu** › **Settings** › **Notifications**.

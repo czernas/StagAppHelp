@@ -6,7 +6,7 @@ title: Zkoušky a fronta čekatelů
 icon: checkmark.seal
 ---
 
-## Termíny zkoušek a zápočtů
+## Termíny zkoušek a zápočtů {plus}
 
 Na kartě **Studium** v části **Zkoušky** jsou Vaše předměty se zkouškami a zápočty. Klepnutím na předmět rozbalíte jeho termíny. Když má předmět zkoušky i zápočty, volbou **Zobrazit** vyberete **Vše**, **Zkoušky**, nebo **Zápočty**. Termíny, které už proběhly, rozbalíte pod **Proběhlé**.
 
@@ -24,6 +24,6 @@ Když je termín plný a STAG frontu povoluje, uvidíte tlačítko **Do fronty**
 
 Aplikace Vás upozorní na nový termín zkoušky, pokud to máte zapnuté (viz **Upozornění**).
 
-### V klasickém vzhledu
+### V klasickém vzhledu {classic}
 
 Termíny najdete v profilu v záložce **Termíny** (nebo v **Menu** › **Termíny**). Každý předmět má svou kartičku. Když má předmět zkoušky i zápočty, přepnete mezi nimi přepínačem **Zkoušky** / **Zápočty**. Tlačítka **Přihlásit**, **Odhlásit**, **Do fronty** a **Odhlásit z fronty** fungují stejně.

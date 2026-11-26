@@ -6,11 +6,11 @@ title: How to sign in?
 icon: person.crop.circle.badge.checkmark
 ---
 
-## Where to sign in
+## Where to sign in {plus}
 
 On the **Today** tab, choose your university and tap **Sign in**. You can also sign in from **Account** behind your initials at the top right.
 
-### In the classic look
+### In the classic look {classic}
 
 Choose your university and sign in on the **Study** tab, or at the top of the **Menu**.
 

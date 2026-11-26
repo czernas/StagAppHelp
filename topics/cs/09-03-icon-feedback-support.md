@@ -22,6 +22,6 @@ V **Účtu** › **Podpořit vývoj** můžete vývoj aplikace podpořit drobný
 
 **O aplikaci** obsahuje kontakt, verzi aplikace, licence použitých knihoven a podmínky použití.
 
-### V klasickém vzhledu
+### V klasickém vzhledu {classic}
 
 **Zpětnou vazbu**, **Podpořit vývoj**, **Nápovědu** a **O aplikaci** najdete v **Menu**. **Ikonu aplikace** změníte v **Menu** › **Nastavení** › **Aplikace**.

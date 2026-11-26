@@ -6,7 +6,7 @@ title: Práce s rozvrhem
 icon: calendar
 ---
 
-## Zobrazení
+## Zobrazení {plus}
 
 Tlačítkem vpravo nahoře (**Zobrazení**) přepínáte mezi:
 
@@ -15,7 +15,7 @@ Tlačítkem vpravo nahoře (**Zobrazení**) přepínáte mezi:
 
 ![Výběr zobrazení](screenshots/timetable_display_cs.png)
 
-## Období
+## Období {plus}
 
 Ikona kalendáře otevře **Období**. Zvolte **Dnes**, **Tento týden**, **Příští týden**, v seznamu a mřížce také **Příštích 30 hodin**. V kalendáři pod nimi můžete **Přejít na datum** nebo vybrat **Vlastní období**. Odsud otevřete i **Harmonogram akademického roku**.
 
@@ -25,7 +25,7 @@ Ikona kalendáře otevře **Období**. Zvolte **Dnes**, **Tento týden**, **Př�
 
 Klepnutím na hodinu otevřete její detail: kdy a kde je, týden semestru, patro, vyučující, **Všechny termíny** (se změnami místnosti) a **Podrobnosti předmětu**. U termínu zkoušky uvidíte obsazenost a přihlásíte se na něj.
 
-## Poznámky
+## Poznámky {plus}
 
 V detailu hodiny nebo po podržení hodiny zvolte **Přidat poznámku**. Poznámka může platit pro **Tento termín** nebo pro **Všechny termíny** daného předmětu. Poznámky vyučujících ze STAGu jsou označené **Z IS/STAG**.
 
@@ -33,7 +33,7 @@ V detailu hodiny nebo po podržení hodiny zvolte **Přidat poznámku**. Poznám
 
 Na stránce předmětu, vyučujícího nebo místnosti otevřete kartou **Celý rozvrh** jejich rozvrh.
 
-### V klasickém vzhledu
+### V klasickém vzhledu {classic}
 
 - **Zobrazení:** tlačítko vpravo nahoře otevře panel, kde přepnete **Seznam** / **Tabulka** a typ aktivit.
 - **Období:** klepněte na název nahoře uprostřed. Vyberte **Dnes**, **Tento týden**, **Příští týden**, **Následující**, nebo období v kalendáři.
